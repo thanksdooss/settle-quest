@@ -64,5 +64,5 @@ sources:
     checked_by: maintainer
     checked_on: 2026-09-21
     next_check_on: 2026-12-20
-    content_hash: sha256:ce3385a6a2cbfb5270c070e9eb3eb83a
-    changed_at: 2026-11-09
+    content_hash: sha256:d2f521b3851ef2a7d0406e98ff22d0fe
+    changed_at: 2026-11-23
